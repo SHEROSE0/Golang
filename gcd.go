@@ -7,7 +7,7 @@ func Gcd(a, b int) int {
 		return 0
 	}
 	for b != 0 {
-		a, b = b, a % b
+		a, b = b, a%b
 	}
 	return a
 }
